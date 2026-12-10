@@ -53,3 +53,7 @@ Tianyi Xu and Hechun Yan (2026). *A Proof of the He–Zhang Conjecture on Comple
 [All versions](https://doi.org/10.5281/zenodo.24807284) · [Citation metadata](CITATION.cff)
 
 The paper is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The accompanying proof code is distributed under the [MIT License](LICENSE).
+
+## External Lean verification
+
+On 10 December 2026, Is It Solved accepted the Lean 4.19.0 verification of the v2.0 proof. Its checker built the submitted project from source and found all 13 named theorems, including the main equality and explicit formula for finite spherical maps. The checked theorems use no `sorry` or `native_decide` and depend only on `propext`, `Classical.choice`, and `Quot.sound`. [View the accepted Lean receipt](https://isitsolved.com/lean/receipts/d37c684d6d56).
