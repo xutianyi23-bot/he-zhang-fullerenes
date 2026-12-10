@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the archived preprint and accompanying Lean proofs."
+title: "A Proof of the He–Zhang Conjecture on Complete Forcing in (4,6)-Fullerenes"
+authors:
+  - family-names: Xu
+    given-names: Tianyi
+    affiliation: University of Chinese Academy of Sciences
+  - family-names: Yan
+    given-names: Hechun
+    affiliation: Nankai University
+version: "2.0"
+date-released: 2026-12-10
+doi: 10.5281/zenodo.25041472
+url: https://doi.org/10.5281/zenodo.25041472
+repository-code: https://github.com/xutianyi23-bot/he-zhang-fullerenes
